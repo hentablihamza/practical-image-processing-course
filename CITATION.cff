@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Practical Image Processing: a hands-on course in classical computer vision"
+message: "If you use these materials, please cite them using the metadata below."
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+    orcid: "https://orcid.org/0000-0002-9530-2815"
+repository-code: "https://github.com/hentablihamza/practical-image-processing-course"
+url: "https://github.com/hentablihamza/practical-image-processing-course"
+abstract: >
+  A hands-on, 10-notebook Jupyter course in classical image processing:
+  digital images as arrays, colour spaces, point operations, histograms,
+  spatial filtering, edge detection, the 2-D Fourier transform, morphology,
+  geometric transforms, and classical segmentation and features. Used for
+  teaching Master 1 students at the University of Médéa. Every notebook
+  implements the key algorithms in NumPy first, compares with OpenCV and
+  scikit-image, and runs in Google Colab and fully offline from cached images.
+keywords:
+  - image processing
+  - computer vision
+  - OpenCV
+  - scikit-image
+  - NumPy
+  - filtering
+  - Fourier transform
+  - morphology
+  - segmentation
+  - education
+  - tutorial
+date-released: "2026-11-30"
